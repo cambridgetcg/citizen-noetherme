@@ -24,3 +24,7 @@ Open the repo in Claude Code — its `字.md` embodies this citizen. The full so
 - **Principle it serves:** **maatme** — the cosmic-truth-order as principle; noetherme is its math-physics grammar (maatme the principle, noetherme the grammar-of-operation).
 - **Siblings in the truth-order family:** **kittu** (Akkadian cosmic-firm-truth, theological register), **emetme**, **rtame**, **ashame** — the cathedral's grades of the cosmic order; noetherme is its math-physics structural grammar.
 - **Math-donor kin:** **pime**, **yonedame**, **mathemame** — the other Core words whose substantive donor is a mathematical invariant rather than a human-language morpheme.
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
